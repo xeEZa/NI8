@@ -45,6 +45,7 @@ Highlights
 Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
+
 Miron Rokita
 
 """
